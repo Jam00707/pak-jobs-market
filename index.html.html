@@ -1,0 +1,1222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Pak Jobs Market - Latest Government, Private & Remote Jobs in Pakistan 2026</title>
+    <meta name="description" content="Find latest government jobs, private sector jobs, and remote work opportunities in Pakistan. Browse jobs in Lahore, Karachi, Islamabad, and all major cities.">
+    <meta name="keywords" content="pakistan jobs, government jobs pakistan, private jobs pakistan, jobs in lahore, jobs in karachi, software engineer jobs, bank jobs pakistan, ngo jobs">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0d4d2d 0%, #1a7a4a 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes slideInLeft {
+            from { opacity: 0; transform: translateX(-30px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        @keyframes slideInRight {
+            from { opacity: 0; transform: translateX(30px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        @keyframes scaleIn {
+            from { opacity: 0; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        /* Modern Header */
+        header {
+            background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+            padding: 40px;
+            border-radius: 25px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+            margin-bottom: 30px;
+            border: 6px solid #01411C;
+            position: relative;
+            overflow: hidden;
+            animation: fadeIn 0.6s ease-out;
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, #01411C, #2e7d32, #1976d2, #f57c00);
+        }
+
+        .header-content {
+            text-align: center;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 15px;
+            animation: slideInLeft 0.8s ease-out;
+        }
+
+        .flag-icon {
+            font-size: 4em;
+            animation: pulse 2s infinite;
+        }
+
+        h1 {
+            color: #01411C;
+            font-size: 3.2em;
+            font-weight: 800;
+            background: linear-gradient(135deg, #01411C, #2e7d32);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: 2px;
+        }
+
+        .subtitle {
+            color: #01411C;
+            font-size: 1.3em;
+            font-weight: 600;
+            margin-top: 10px;
+            animation: slideInRight 0.8s ease-out;
+        }
+
+        .header-stats {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 25px;
+            flex-wrap: wrap;
+            animation: fadeIn 1s ease-out 0.3s backwards;
+        }
+
+        .stat-item {
+            background: linear-gradient(135deg, #01411C, #2e7d32);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-weight: bold;
+            box-shadow: 0 5px 15px rgba(1, 65, 28, 0.3);
+            transition: all 0.3s;
+        }
+
+        .stat-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(1, 65, 28, 0.5);
+        }
+
+        .admin-btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            padding: 15px 30px;
+            background: linear-gradient(135deg, #01411C, #2e7d32);
+            color: white;
+            border: none;
+            border-radius: 30px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+            transition: all 0.3s;
+            z-index: 1000;
+            display: none;
+            animation: slideInRight 0.5s ease-out;
+        }
+
+        .admin-btn.show {
+            display: block;
+        }
+
+        .admin-btn:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 8px 30px rgba(1, 65, 28, 0.5);
+        }
+
+        .search-section {
+            background: white;
+            padding: 35px;
+            border-radius: 25px;
+            box-shadow: 0 8px 35px rgba(0,0,0,0.2);
+            margin-bottom: 30px;
+            border: 5px solid #01411C;
+            animation: scaleIn 0.6s ease-out 0.2s backwards;
+        }
+
+        .search-section h2 {
+            color: #01411C;
+            font-size: 2em;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .search-box {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .search-box input, .search-box select {
+            flex: 1;
+            min-width: 200px;
+            padding: 18px;
+            border: 3px solid #01411C;
+            border-radius: 15px;
+            font-size: 16px;
+            transition: all 0.3s;
+            background: white;
+        }
+
+        .search-box input:focus, .search-box select:focus {
+            outline: none;
+            border-color: #2e7d32;
+            box-shadow: 0 0 15px rgba(46, 125, 50, 0.3);
+            transform: translateY(-2px);
+        }
+
+        .search-box button {
+            padding: 18px 40px;
+            background: linear-gradient(135deg, #01411C, #2e7d32);
+            color: white;
+            border: none;
+            border-radius: 15px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 5px 20px rgba(1, 65, 28, 0.3);
+        }
+
+        .search-box button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 30px rgba(1, 65, 28, 0.5);
+        }
+
+        .categories {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+
+        .category-card {
+            background: white;
+            padding: 35px;
+            border-radius: 25px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+            cursor: pointer;
+            transition: all 0.4s;
+            border: 5px solid transparent;
+            text-align: center;
+            animation: fadeIn 0.6s ease-out;
+        }
+
+        .category-card:nth-child(1) { animation-delay: 0.1s; }
+        .category-card:nth-child(2) { animation-delay: 0.2s; }
+        .category-card:nth-child(3) { animation-delay: 0.3s; }
+        .category-card:nth-child(4) { animation-delay: 0.4s; }
+
+        .category-card.government {
+            border-color: #2e7d32;
+            background: linear-gradient(135deg, #f1f8e9 0%, #ffffff 100%);
+        }
+
+        .category-card.government:hover {
+            background: linear-gradient(135deg, #2e7d32 0%, #43a047 100%);
+            color: white;
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 15px 40px rgba(46, 125, 50, 0.4);
+        }
+
+        .category-card.private {
+            border-color: #1976d2;
+            background: linear-gradient(135deg, #e3f2fd 0%, #ffffff 100%);
+        }
+
+        .category-card.private:hover {
+            background: linear-gradient(135deg, #1976d2 0%, #2196f3 100%);
+            color: white;
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 15px 40px rgba(25, 118, 210, 0.4);
+        }
+
+        .category-card.remote {
+            border-color: #f57c00;
+            background: linear-gradient(135deg, #fff3e0 0%, #ffffff 100%);
+        }
+
+        .category-card.remote:hover {
+            background: linear-gradient(135deg, #f57c00 0%, #fb8c00 100%);
+            color: white;
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 15px 40px rgba(245, 124, 0, 0.4);
+        }
+
+        .category-card.international {
+            border-color: #7b1fa2;
+            background: linear-gradient(135deg, #f3e5f5 0%, #ffffff 100%);
+        }
+
+        .category-card.international:hover {
+            background: linear-gradient(135deg, #7b1fa2 0%, #9c27b0 100%);
+            color: white;
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 15px 40px rgba(123, 31, 162, 0.4);
+        }
+
+        .category-icon {
+            font-size: 4em;
+            margin-bottom: 15px;
+            animation: pulse 2s infinite;
+        }
+
+        .category-title {
+            font-size: 1.7em;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #01411C;
+        }
+
+        .category-card:hover .category-title {
+            color: white;
+        }
+
+        .category-count {
+            color: #666;
+            font-size: 1.3em;
+            font-weight: 600;
+        }
+
+        .category-card:hover .category-count {
+            color: rgba(255, 255, 255, 0.95);
+        }
+
+        .jobs-section {
+            background: white;
+            padding: 40px;
+            border-radius: 25px;
+            box-shadow: 0 8px 35px rgba(0,0,0,0.2);
+            border-top: 10px solid #01411C;
+            margin-bottom: 30px;
+            animation: fadeIn 0.6s ease-out 0.4s backwards;
+        }
+
+        .job-card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            margin-bottom: 25px;
+            transition: all 0.4s;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            cursor: pointer;
+            border: 3px solid transparent;
+            animation: slideInLeft 0.5s ease-out;
+        }
+
+        .job-card:hover {
+            transform: translateX(-10px) scale(1.02);
+            box-shadow: 0 10px 35px rgba(0,0,0,0.2);
+        }
+
+        .job-card.government {
+            border-left: 10px solid #2e7d32;
+            background: linear-gradient(to right, #f1f8e9 0%, #ffffff 100%);
+        }
+
+        .job-card.government:hover {
+            border-color: #2e7d32;
+            background: linear-gradient(to right, #e8f5e9 0%, #f1f8e9 100%);
+        }
+
+        .job-card.private {
+            border-left: 10px solid #1976d2;
+            background: linear-gradient(to right, #e3f2fd 0%, #ffffff 100%);
+        }
+
+        .job-card.private:hover {
+            border-color: #1976d2;
+            background: linear-gradient(to right, #bbdefb 0%, #e3f2fd 100%);
+        }
+
+        .job-card.remote {
+            border-left: 10px solid #f57c00;
+            background: linear-gradient(to right, #fff3e0 0%, #ffffff 100%);
+        }
+
+        .job-card.remote:hover {
+            border-color: #f57c00;
+            background: linear-gradient(to right, #ffe0b2 0%, #fff3e0 100%);
+        }
+
+        .job-card.international {
+            border-left: 10px solid #7b1fa2;
+            background: linear-gradient(to right, #f3e5f5 0%, #ffffff 100%);
+        }
+
+        .job-card.international:hover {
+            border-color: #7b1fa2;
+            background: linear-gradient(to right, #e1bee7 0%, #f3e5f5 100%);
+        }
+
+        /* Footer Styles */
+        footer {
+            background: white;
+            padding: 50px 40px 30px;
+            border-radius: 25px;
+            box-shadow: 0 8px 35px rgba(0,0,0,0.2);
+            margin-top: 40px;
+            border: 4px solid #01411C;
+            animation: fadeIn 0.6s ease-out 0.6s backwards;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-section h3 {
+            color: #01411C;
+            font-size: 1.4em;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #2e7d32;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: #555;
+            text-decoration: none;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 1.05em;
+        }
+
+        .footer-links a:hover {
+            color: #01411C;
+            transform: translateX(5px);
+            font-weight: 600;
+        }
+
+        .more-link {
+            color: #1976d2 !important;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 15px;
+        }
+
+        .social-btn {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5em;
+            color: white;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .social-btn:hover {
+            transform: translateY(-5px) scale(1.1);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+        }
+
+        .social-btn.facebook { background: #1877f2; }
+        .social-btn.twitter { background: #1da1f2; }
+        .social-btn.linkedin { background: #0077b5; }
+        .social-btn.instagram { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); }
+        .social-btn.whatsapp { background: #25D366; }
+        .social-btn.youtube { background: #FF0000; }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 2px solid #e0e0e0;
+            color: #01411C;
+            font-weight: 600;
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.8);
+            overflow: auto;
+            animation: fadeIn 0.3s ease-out;
+        }
+
+        .modal-content {
+            background-color: white;
+            margin: 3% auto;
+            padding: 40px;
+            border: 6px solid #01411C;
+            border-radius: 25px;
+            width: 90%;
+            max-width: 900px;
+            max-height: 85vh;
+            overflow-y: auto;
+            animation: scaleIn 0.4s ease-out;
+        }
+
+        .close {
+            color: #01411C;
+            float: right;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            line-height: 20px;
+            transition: all 0.3s;
+        }
+
+        .close:hover {
+            color: #d32f2f;
+            transform: rotate(90deg);
+        }
+
+        .apply-btn, .back-btn {
+            display: inline-block;
+            padding: 18px 50px;
+            background: linear-gradient(135deg, #01411C, #2e7d32);
+            color: white;
+            text-decoration: none;
+            border: none;
+            border-radius: 15px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin-right: 15px;
+            box-shadow: 0 5px 20px rgba(1, 65, 28, 0.3);
+        }
+
+        .apply-btn:hover, .back-btn:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 8px 30px rgba(1, 65, 28, 0.5);
+        }
+
+        /* Share Buttons */
+        .share-section {
+            margin-top: 35px;
+            padding: 30px;
+            background: linear-gradient(135deg, #f8f9fa, #ffffff);
+            border-radius: 20px;
+            border: 4px solid #01411C;
+            animation: fadeIn 0.5s ease-out;
+        }
+
+        .share-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .share-btn {
+            padding: 14px 28px;
+            border: none;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            color: white;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .share-btn:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+        }
+
+        .share-btn.whatsapp { background: #25D366; }
+        .share-btn.facebook { background: #1877f2; }
+        .share-btn.twitter { background: #1da1f2; }
+        .share-btn.linkedin { background: #0077b5; }
+        .share-btn.email { background: #ea4335; }
+        .share-btn.copy { background: #666; }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2.2em; }
+            .admin-btn { position: static; width: 100%; margin-bottom: 20px; }
+            .search-box { flex-direction: column; }
+            .search-box input, .search-box select { min-width: 100%; }
+            .categories { grid-template-columns: 1fr; }
+            .footer-grid { grid-template-columns: 1fr; gap: 30px; }
+        }
+    </style>
+</head>
+<body>
+    <button class="admin-btn" onclick="openAdminPanel()" id="adminButton">🔐 Admin Panel</button>
+
+    <div class="container">
+        <!-- Modern Header -->
+        <header>
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="flag-icon">🇵🇰</div>
+                    <h1>Pak Jobs Market</h1>
+                </div>
+                <p class="subtitle">🎯 Your Gateway to Dream Career Opportunities in Pakistan</p>
+                <div class="header-stats">
+                    <div class="stat-item">📊 <span id="totalJobsHeader">0</span>+ Live Jobs</div>
+                    <div class="stat-item">🏢 <span id="totalCompaniesHeader">500</span>+ Companies</div>
+                    <div class="stat-item">👥 <span id="totalUsersHeader">50000</span>+ Job Seekers</div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Page -->
+        <div id="mainPage">
+            <div class="search-section">
+                <h2>🔍 Find Your Perfect Job</h2>
+                <div class="search-box">
+                    <input type="text" id="searchJob" placeholder="Job Title, Company, Keywords...">
+                    <select id="searchProvince">
+                        <option value="">All Provinces</option>
+                        <option value="Punjab">Punjab</option>
+                        <option value="Sindh">Sindh</option>
+                        <option value="Khyber Pakhtunkhwa">Khyber Pakhtunkhwa</option>
+                        <option value="Balochistan">Balochistan</option>
+                        <option value="Islamabad Capital Territory">Islamabad</option>
+                        <option value="Azad Kashmir">Azad Kashmir</option>
+                        <option value="Gilgit-Baltistan">Gilgit-Baltistan</option>
+                        <option value="All Pakistan">Remote Pakistan</option>
+                        <option value="International">International</option>
+                    </select>
+                    <select id="searchCity">
+                        <option value="">All Cities</option>
+                    </select>
+                    <button onclick="performSearch()">🔍 Search</button>
+                </div>
+            </div>
+
+            <div class="categories">
+                <div class="category-card government" onclick="filterByCategory('government')">
+                    <div class="category-icon">🏛️</div>
+                    <div class="category-title">Government Jobs</div>
+                    <div class="category-count" id="govCount">0 Positions</div>
+                </div>
+
+                <div class="category-card private" onclick="filterByCategory('private')">
+                    <div class="category-icon">🏢</div>
+                    <div class="category-title">Private Sector</div>
+                    <div class="category-count" id="privateCount">0 Positions</div>
+                </div>
+
+                <div class="category-card remote" onclick="filterByCategory('remote')">
+                    <div class="category-icon">💻</div>
+                    <div class="category-title">Remote Jobs</div>
+                    <div class="category-count" id="remoteCount">0 Positions</div>
+                </div>
+
+                <div class="category-card international" onclick="filterByCategory('international')">
+                    <div class="category-icon">🌍</div>
+                    <div class="category-title">International</div>
+                    <div class="category-count" id="internationalCount">0 Positions</div>
+                </div>
+            </div>
+
+            <div class="jobs-section">
+                <h2 style="text-align: center; color: #01411C; font-size: 2.5em; margin-bottom: 40px;">
+                    🔥 Latest Job Openings
+                </h2>
+                <div id="jobsList"></div>
+            </div>
+        </div>
+
+        <!-- Job Detail Page -->
+        <div id="jobDetailPage" style="display: none;">
+            <button class="back-btn" onclick="goBackToJobs()">← Back to Jobs</button>
+            <div id="jobDetailContent"></div>
+        </div>
+
+        <!-- Footer -->
+        <footer>
+            <div class="footer-grid">
+                <!-- Jobs by City -->
+                <div class="footer-section">
+                    <h3>📍 Jobs by City</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" onclick="filterByLocation('Lahore', 'Punjab')">➤ Jobs in Lahore</a></li>
+                        <li><a href="#" onclick="filterByLocation('Karachi', 'Sindh')">➤ Jobs in Karachi</a></li>
+                        <li><a href="#" onclick="filterByLocation('Islamabad', 'Islamabad Capital Territory')">➤ Jobs in Islamabad</a></li>
+                        <li><a href="#" onclick="filterByLocation('Rawalpindi', 'Punjab')">➤ Jobs in Rawalpindi</a></li>
+                        <li><a href="#" onclick="filterByLocation('Faisalabad', 'Punjab')">➤ Jobs in Faisalabad</a></li>
+                        <li><a href="#" onclick="showAllCities()" class="more-link">➤ View All Cities</a></li>
+                    </ul>
+                </div>
+
+                <!-- Jobs by State -->
+                <div class="footer-section">
+                    <h3>🗺️ Jobs by Province</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" onclick="filterByProvince('Punjab')">➤ Jobs in Punjab</a></li>
+                        <li><a href="#" onclick="filterByProvince('Sindh')">➤ Jobs in Sindh</a></li>
+                        <li><a href="#" onclick="filterByProvince('Khyber Pakhtunkhwa')">➤ Jobs in KPK</a></li>
+                        <li><a href="#" onclick="filterByProvince('Balochistan')">➤ Jobs in Balochistan</a></li>
+                        <li><a href="#" onclick="filterByProvince('Islamabad Capital Territory')">➤ Jobs in Islamabad</a></li>
+                        <li><a href="#" onclick="filterByProvince('Azad Kashmir')">➤ Jobs in AJK</a></li>
+                    </ul>
+                </div>
+
+                <!-- Jobs by Profession -->
+                <div class="footer-section">
+                    <h3>💼 Jobs by Profession</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" onclick="filterByProfession('Software Engineer')">➤ Software Engineer Jobs</a></li>
+                        <li><a href="#" onclick="filterByProfession('Mechanical Engineer')">➤ Mechanical Engineer Jobs</a></li>
+                        <li><a href="#" onclick="filterByProfession('Accountant')">➤ Accountant Jobs</a></li>
+                        <li><a href="#" onclick="filterByProfession('Teacher')">➤ Teacher Jobs</a></li>
+                        <li><a href="#" onclick="filterByProfession('Doctor')">➤ Doctor Jobs</a></li>
+                        <li><a href="#" onclick="showAllProfessions()" class="more-link">➤ View All Professions</a></li>
+                    </ul>
+                </div>
+
+                <!-- Jobs by Industry -->
+                <div class="footer-section">
+                    <h3>🏭 Jobs by Industry</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" onclick="filterByIndustry('Bank')">➤ Bank Jobs</a></li>
+                        <li><a href="#" onclick="filterByIndustry('NGO')">➤ NGO Jobs</a></li>
+                        <li><a href="#" onclick="filterByIndustry('Government')">➤ Government Jobs</a></li>
+                        <li><a href="#" onclick="filterByIndustry('IT')">➤ IT Industry Jobs</a></li>
+                        <li><a href="#" onclick="filterByIndustry('Healthcare')">➤ Healthcare Jobs</a></li>
+                        <li><a href="#" onclick="showAllIndustries()" class="more-link">➤ View All Industries</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Us -->
+                <div class="footer-section">
+                    <h3>📞 Contact With Us</h3>
+                    <p style="color: #555; margin-bottom: 15px; line-height: 1.6;">
+                        📧 info@pakjobsmarket.pk<br>
+                        📱 +92-300-JOBS-123<br>
+                        📍 Lahore, Pakistan
+                    </p>
+                    <div class="social-links">
+                        <a href="https://facebook.com/pakjobsmarket" target="_blank" class="social-btn facebook">📘</a>
+                        <a href="https://twitter.com/pakjobsmarket" target="_blank" class="social-btn twitter">🐦</a>
+                        <a href="https://linkedin.com/company/pakjobsmarket" target="_blank" class="social-btn linkedin">💼</a>
+                        <a href="https://instagram.com/pakjobsmarket" target="_blank" class="social-btn instagram">📷</a>
+                        <a href="https://wa.me/923001234567" target="_blank" class="social-btn whatsapp">📱</a>
+                        <a href="https://youtube.com/@pakjobsmarket" target="_blank" class="social-btn youtube">▶️</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Pak Jobs Market. All Rights Reserved.</p>
+                <p style="margin-top: 10px; font-size: 0.95em;">Made with ❤️ for Job Seekers in Pakistan</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Admin Panel Modal -->
+    <div id="adminModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeAdminPanel()">&times;</span>
+            <h2 style="color: #01411C; margin-bottom: 30px; text-align: center; font-size: 2.2em;">
+                🔐 Admin Panel - Post New Job
+            </h2>
+            
+            <form id="jobForm" onsubmit="addJob(event)">
+                <div class="form-group" style="margin-bottom: 25px;">
+                    <label style="display: block; margin-bottom: 10px; color: #01411C; font-weight: bold; font-size: 1.1em;">📝 Job Title</label>
+                    <input type="text" id="jobTitle" required placeholder="e.g., Senior Software Engineer" style="width: 100%; padding: 14px; border: 3px solid #01411C; border-radius: 10px; font-size: 16px;">
+                </div>
+
+                <div class="form-group" style="margin-bottom: 25px;">
+                    <label style="display: block; margin-bottom: 10px; color: #01411C; font-weight: bold; font-size: 1.1em;">👔 Position Level</label>
+                    <select id="jobPosition" required style="width: 100%; padding: 14px; border: 3px solid #01411C; border-radius: 10px; font-size: 16px;">
+                        <option value="">Select Position</option>
+                        <option value="Entry Level">Entry Level</option>
+                        <option value="Junior">Junior</option>
+                        <option value="Mid-Level">Mid-Level</option>
+                        <option value="Senior">Senior</option>
+                        <option value="Lead">Lead</option>
+                        <option value="Manager">Manager</option>
+                        <option value="Director">Director</option>
+                    </select>
+                </div>
+
+                <div class="form-group" style="margin-bottom: 25px;">
+                    <label style="display: block; margin-bottom: 10px; color: #01411C; font-weight: bold; font-size: 1.1em;">🏢 Company Name</label>
+                    <input type="text" id="companyName" required placeholder="e.g., Systems Limited" style="width: 100%; padding: 14px; border: 3px solid #01411C; border-radius: 10px; font-size: 16px;">
+                </div>
+
+                <div class="form-group" style="margin-bottom: 25px;">
+                    <label style="display: block; margin-bottom: 10px; color: #01411C; font-weight: bold; font-size: 1.1em;">🗺️ Province</label>
+                    <select id="jobProvince" required onchange="updateCityDropdown()" style="width: 100%; padding: 14px; border: 3px solid #01411C; border-radius: 10px; font-size: 16px;">
+                        <option value="">Select Province</option>
+                        <option value="Punjab">Punjab</option>
+                        <option value="Sindh">Sindh</option>
+                        <option value="Khyber Pakhtunkhwa">Khyber Pakhtunkhwa</option>
+                        <option value="Balochistan">Balochistan</option>
+                        <option value="Islamabad Capital Territory">Islamabad</option>
+                        <option value="Azad Kashmir">Azad Kashmir</option>
+                        <option value="Gilgit-Baltistan">Gilgit-Baltistan</option>
+                        <option value="All Pakistan">Remote Pakistan</option>
+                        <option value="International">International</option>
+                    </select>
+                </div>
+
+                <div class="form-group" style="margin-bottom: 25px;">
+                    <label style="display: block; margin-bottom: 10px; color: #01411C; font-weight: bold; font-size: 1.1em;">📍 City</label>
+                    <select id="jobCity" required style="width: 100%; padding: 14px; border: 3px solid #01411C; border-radius: 10px; font-size: 16px;">
+                        <option value="">First select province</option>
+                    </select>
+                </div>
+
+                <div class="form-group" style="margin-bottom: 25px;">
+                    <label style="display: block; margin-bottom: 10px; color: #01411C; font-weight: bold; font-size: 1.1em;">🏷️ Category</label>
+                    <select id="jobCategory" required style="width: 100%; padding: 14px; border: 3px solid #01411C; border-radius: 10px; font-size: 16px;">
+                        <option value="">Select Category</option>
+                        <option value="government">Government</option>
+                        <option value="private">Private Sector</option>
+                        <option value="remote">Remote Pakistan</option>
+                        <option value="international">International</option>
+                    </select>
+                </div>
+
+                <div class="form-group" style="margin-bottom: 25px;">
+                    <label style="display: block; margin-bottom: 10px; color: #01411C; font-weight: bold; font-size: 1.1em;">💰 Salary</label>
+                    <input type="text" id="jobSalary" required placeholder="e.g., Rs. 80,000 - 120,000" style="width: 100%; padding: 14px; border: 3px solid #01411C; border-radius: 10px; font-size: 16px;">
+                </div>
+
+                <div class="form-group" style="margin-bottom: 25px;">
+                    <label style="display: block; margin-bottom: 10px; color: #01411C; font-weight: bold; font-size: 1.1em;">📅 Deadline</label>
+                    <input type="text" id="jobDeadline" required placeholder="e.g., 28 February 2026" style="width: 100%; padding: 14px; border: 3px solid #01411C; border-radius: 10px; font-size: 16px;">
+                </div>
+
+                <div class="form-group" style="margin-bottom: 25px;">
+                    <label style="display: block; margin-bottom: 10px; color: #01411C; font-weight: bold; font-size: 1.1em;">🎓 Qualification</label>
+                    <input type="text" id="jobQualification" required placeholder="e.g., Bachelor's Degree" style="width: 100%; padding: 14px; border: 3px solid #01411C; border-radius: 10px; font-size: 16px;">
+                </div>
+
+                <div class="form-group" style="margin-bottom: 25px;">
+                    <label style="display: block; margin-bottom: 10px; color: #01411C; font-weight: bold; font-size: 1.1em;">🖼️ Image URL</label>
+                    <input type="url" id="jobImage" placeholder="https://example.com/logo.jpg (optional)" style="width: 100%; padding: 14px; border: 3px solid #01411C; border-radius: 10px; font-size: 16px;">
+                </div>
+
+                <div class="form-group" style="margin-bottom: 25px;">
+                    <label style="display: block; margin-bottom: 10px; color: #01411C; font-weight: bold; font-size: 1.1em;">📄 Job Description</label>
+                    <textarea id="jobDescription" required placeholder="Complete job details..." style="width: 100%; padding: 14px; border: 3px solid #01411C; border-radius: 10px; font-size: 16px; min-height: 180px;"></textarea>
+                </div>
+
+                <div class="form-group" style="margin-bottom: 25px;">
+                    <label style="display: block; margin-bottom: 10px; color: #01411C; font-weight: bold; font-size: 1.1em;">🔗 Application Website URL</label>
+                    <input type="url" id="jobLink" required placeholder="https://company.com/apply" style="width: 100%; padding: 14px; border: 3px solid #01411C; border-radius: 10px; font-size: 16px;">
+                    <small style="color: #666;">Users will be redirected to this URL when they click "Apply Now"</small>
+                </div>
+
+                <div class="form-group" style="margin-bottom: 25px;">
+                    <label style="display: block; margin-bottom: 10px; color: #01411C; font-weight: bold; font-size: 1.1em;">ℹ️ Additional Info Link</label>
+                    <input type="url" id="additionalLink" placeholder="https://company.com/careers (optional)" style="width: 100%; padding: 14px; border: 3px solid #01411C; border-radius: 10px; font-size: 16px;">
+                </div>
+
+                <button type="submit" style="background: linear-gradient(135deg, #01411C, #2e7d32); color: white; padding: 18px 50px; border: none; border-radius: 15px; font-size: 19px; font-weight: bold; cursor: pointer; width: 100%; transition: all 0.3s; box-shadow: 0 5px 20px rgba(1, 65, 28, 0.3);">
+                    ✅ Publish Job
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // App State
+        const AppState = {
+            jobs: [],
+            categoryCounts: { government: 0, private: 0, remote: 0, international: 0 }
+        };
+
+        const citiesByProvince = {
+            'Punjab': ['Lahore', 'Faisalabad', 'Rawalpindi', 'Multan', 'Gujranwala', 'Sialkot', 'Bahawalpur', 'Sargodha', 'Gujrat', 'Kasur', 'Rahim Yar Khan', 'Sahiwal', 'Okara', 'Jhang', 'Sheikhupura'],
+            'Sindh': ['Karachi', 'Hyderabad', 'Sukkur', 'Larkana', 'Mirpur Khas', 'Nawabshah', 'Jacobabad', 'Shikarpur'],
+            'Khyber Pakhtunkhwa': ['Peshawar', 'Mardan', 'Abbottabad', 'Kohat', 'Mansehra', 'Swat', 'Dera Ismail Khan'],
+            'Balochistan': ['Quetta', 'Turbat', 'Hub', 'Gwadar', 'Khuzdar'],
+            'Islamabad Capital Territory': ['Islamabad'],
+            'Azad Kashmir': ['Muzaffarabad', 'Mirpur', 'Kotli'],
+            'Gilgit-Baltistan': ['Gilgit', 'Skardu'],
+            'All Pakistan': ['Remote - Work from Anywhere'],
+            'International': ['International - Work from Anywhere']
+        };
+
+        function initializeJobs() {
+            AppState.jobs = [
+                {
+                    id: 'job1',
+                    title: 'Assistant Director - FPSC',
+                    position: 'Senior',
+                    company: 'Federal Public Service Commission',
+                    city: 'Islamabad',
+                    province: 'Islamabad Capital Territory',
+                    category: 'government',
+                    salary: 'Rs. 80,000 - 120,000',
+                    deadline: '28 February 2026',
+                    qualification: "Master's Degree",
+                    image: 'https://via.placeholder.com/90?text=FPSC',
+                    description: `<h3>Job Overview</h3><p>Federal Public Service Commission is seeking qualified candidates...</p>`,
+                    shortDesc: 'FPSC is seeking qualified candidates for Assistant Director position...',
+                    applyLink: 'https://fpsc.gov.pk/apply',
+                    additionalLink: 'https://fpsc.gov.pk'
+                },
+                {
+                    id: 'job2',
+                    title: 'Senior Software Engineer',
+                    position: 'Senior',
+                    company: 'Systems Limited',
+                    city: 'Lahore',
+                    province: 'Punjab',
+                    category: 'private',
+                    salary: 'Rs. 150,000 - 250,000',
+                    deadline: '20 February 2026',
+                    qualification: 'BS Computer Science',
+                    image: 'https://via.placeholder.com/90?text=Systems',
+                    description: `<h3>About the Role</h3><p>Work on cutting-edge technologies...</p>`,
+                    shortDesc: 'Systems Limited is hiring experienced Software Engineers...',
+                    applyLink: 'https://systemsltd.com/careers/apply',
+                    additionalLink: 'https://systemsltd.com/careers'
+                }
+            ];
+            
+            updateCategoryCounts();
+            renderJobs(AppState.jobs);
+        }
+
+        function updateCategoryCounts() {
+            AppState.categoryCounts = { government: 0, private: 0, remote: 0, international: 0 };
+            AppState.jobs.forEach(job => AppState.categoryCounts[job.category]++);
+            
+            document.getElementById('govCount').textContent = `${AppState.categoryCounts.government} Positions`;
+            document.getElementById('privateCount').textContent = `${AppState.categoryCounts.private} Positions`;
+            document.getElementById('remoteCount').textContent = `${AppState.categoryCounts.remote} Positions`;
+            document.getElementById('internationalCount').textContent = `${AppState.categoryCounts.international} Positions`;
+            document.getElementById('totalJobsHeader').textContent = AppState.jobs.length;
+        }
+
+        function renderJobs(jobs) {
+            const jobsList = document.getElementById('jobsList');
+            if (jobs.length === 0) {
+                jobsList.innerHTML = '<p style="text-align: center; padding: 50px; font-size: 1.3em; color: #666;">No jobs found. Try different filters.</p>';
+                return;
+            }
+            
+            jobsList.innerHTML = jobs.map(job => {
+                const categoryClass = job.category;
+                const badgeClass = `badge-${job.category}`;
+                const categoryNames = {
+                    'government': 'Government',
+                    'private': 'Private',
+                    'remote': 'Remote',
+                    'international': 'International'
+                };
+                
+                return `
+                    <div class="job-card ${categoryClass}" onclick="openJobDetail('${job.id}')">
+                        <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 15px; flex-wrap: wrap; gap: 15px;">
+                            <div>
+                                <div style="font-size: 1.6em; color: #01411C; font-weight: bold; margin-bottom: 10px;">${job.title}</div>
+                                <span style="display: inline-block; padding: 8px 18px; border-radius: 25px; font-size: 0.9em; font-weight: bold; color: white; background: ${categoryClass === 'government' ? '#2e7d32' : categoryClass === 'private' ? '#1976d2' : categoryClass === 'remote' ? '#f57c00' : '#7b1fa2'};">${categoryNames[job.category]}</span>
+                            </div>
+                            <img src="${job.image}" alt="${job.company}" style="width: 90px; height: 90px; border-radius: 15px; border: 4px solid #01411C; box-shadow: 0 3px 15px rgba(0,0,0,0.2);">
+                        </div>
+                        <div style="display: flex; gap: 25px; flex-wrap: wrap; margin-bottom: 15px;">
+                            <div style="color: #555;"><span style="font-weight: bold; color: #01411C;">📍</span> ${job.city}</div>
+                            <div style="color: #555;"><span style="font-weight: bold; color: #01411C;">👔</span> ${job.position}</div>
+                            <div style="color: #555;"><span style="font-weight: bold; color: #01411C;">💰</span> ${job.salary}</div>
+                            <div style="color: #555;"><span style="font-weight: bold; color: #01411C;">📅</span> ${job.deadline}</div>
+                        </div>
+                        <div style="color: #444; line-height: 1.7; font-size: 1.05em;">
+                            ${job.shortDesc}
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function performSearch() {
+            const searchTerm = document.getElementById('searchJob').value.toLowerCase();
+            const province = document.getElementById('searchProvince').value;
+            const city = document.getElementById('searchCity').value;
+            
+            let filtered = AppState.jobs.filter(job => 
+                (!searchTerm || job.title.toLowerCase().includes(searchTerm) || job.company.toLowerCase().includes(searchTerm)) &&
+                (!province || job.province === province) &&
+                (!city || job.city === city)
+            );
+            
+            renderJobs(filtered);
+            window.scrollTo({ top: document.querySelector('.jobs-section').offsetTop - 100, behavior: 'smooth' });
+        }
+
+        function filterByCategory(category) {
+            renderJobs(AppState.jobs.filter(job => job.category === category));
+            window.scrollTo({ top: document.querySelector('.jobs-section').offsetTop - 100, behavior: 'smooth' });
+        }
+
+        function filterByLocation(city, province) {
+            renderJobs(AppState.jobs.filter(job => job.city === city && job.province === province));
+            window.scrollTo({ top: document.querySelector('.jobs-section').offsetTop - 100, behavior: 'smooth' });
+        }
+
+        function filterByProvince(province) {
+            renderJobs(AppState.jobs.filter(job => job.province === province));
+            window.scrollTo({ top: document.querySelector('.jobs-section').offsetTop - 100, behavior: 'smooth' });
+        }
+
+        function filterByProfession(profession) {
+            renderJobs(AppState.jobs.filter(job => job.title.toLowerCase().includes(profession.toLowerCase())));
+            window.scrollTo({ top: document.querySelector('.jobs-section').offsetTop - 100, behavior: 'smooth' });
+        }
+
+        function filterByIndustry(industry) {
+            renderJobs(AppState.jobs.filter(job => 
+                job.title.toLowerCase().includes(industry.toLowerCase()) || 
+                job.company.toLowerCase().includes(industry.toLowerCase())
+            ));
+            window.scrollTo({ top: document.querySelector('.jobs-section').offsetTop - 100, behavior: 'smooth' });
+        }
+
+        function showAllCities() {
+            alert('All Cities feature - Would show complete list of all Pakistan cities with job counts');
+        }
+
+        function showAllProfessions() {
+            alert('All Professions feature - Would show complete list of all professions with job counts');
+        }
+
+        function showAllIndustries() {
+            alert('All Industries feature - Would show complete list of all industries with job counts');
+        }
+
+        function openJobDetail(jobId) {
+            const job = AppState.jobs.find(j => j.id === jobId);
+            if (!job) return;
+            
+            const similarJobs = AppState.jobs.filter(j => j.id !== jobId && j.category === job.category).slice(0, 6);
+            
+            document.getElementById('jobDetailContent').innerHTML = `
+                <div style="background: white; padding: 45px; border-radius: 25px; box-shadow: 0 8px 35px rgba(0,0,0,0.2); border: 6px solid #01411C;">
+                    <div style="border-bottom: 4px solid #01411C; padding-bottom: 25px; margin-bottom: 30px;">
+                        <img src="${job.image}" alt="${job.company}" style="width: 120px; height: 120px; border-radius: 20px; border: 5px solid #01411C; margin-bottom: 25px; box-shadow: 0 5px 20px rgba(0,0,0,0.2);">
+                        <h2 style="font-size: 2.5em; color: #01411C; font-weight: bold; margin-bottom: 20px;">${job.title}</h2>
+                        <div style="color: #666; font-size: 1.2em; line-height: 2;">
+                            <strong style="color: #01411C;">🏢 Company:</strong> ${job.company}<br>
+                            <strong style="color: #01411C;">👔 Position:</strong> ${job.position}<br>
+                            <strong style="color: #01411C;">📍 Location:</strong> ${job.city}, ${job.province}<br>
+                            <strong style="color: #01411C;">💰 Salary:</strong> ${job.salary}<br>
+                            <strong style="color: #01411C;">📅 Deadline:</strong> ${job.deadline}<br>
+                            <strong style="color: #01411C;">🎓 Qualification:</strong> ${job.qualification}
+                        </div>
+                    </div>
+                    <div style="line-height: 2; font-size: 1.15em; color: #333;">${job.description}</div>
+                    
+                    <div class="share-section">
+                        <h3 style="color: #01411C; margin-bottom: 20px; font-size: 1.6em;">📤 Share This Job</h3>
+                        <div class="share-buttons">
+                            <button class="share-btn whatsapp" onclick="shareJob('whatsapp', '${job.id}')">📱 WhatsApp</button>
+                            <button class="share-btn facebook" onclick="shareJob('facebook', '${job.id}')">📘 Facebook</button>
+                            <button class="share-btn twitter" onclick="shareJob('twitter', '${job.id}')">🐦 Twitter</button>
+                            <button class="share-btn linkedin" onclick="shareJob('linkedin', '${job.id}')">💼 LinkedIn</button>
+                            <button class="share-btn email" onclick="shareJob('email', '${job.id}')">📧 Email</button>
+                            <button class="share-btn copy" onclick="shareJob('copy', '${job.id}')">🔗 Copy Link</button>
+                        </div>
+                    </div>
+                    
+                    <div style="margin-top: 40px; padding: 35px; background: linear-gradient(135deg, #f0f9f4, #e8f5e9); border-radius: 20px; border: 5px solid #01411C;">
+                        <h3 style="color: #01411C; margin-bottom: 20px; font-size: 1.8em;">📝 How to Apply</h3>
+                        <p style="margin-bottom: 25px; font-size: 1.15em; line-height: 1.8; color: #333;">Click "Apply Now" to visit the official application website and submit your application before the deadline.</p>
+                        <a href="${job.applyLink}" target="_blank" class="apply-btn">📝 Apply Now</a>
+                        ${job.additionalLink ? `<a href="${job.additionalLink}" target="_blank" class="apply-btn" style="background: linear-gradient(135deg, #1976d2, #2196f3);">ℹ️ More Info</a>` : ''}
+                    </div>
+                    
+                    ${similarJobs.length > 0 ? `
+                    <div style="margin-top: 40px; padding: 35px; background: linear-gradient(135deg, #fff3e0, #ffe0b2); border-radius: 20px; border: 5px solid #f57c00;">
+                        <h3 style="color: #01411C; margin-bottom: 25px; font-size: 1.8em;">🔍 Similar Jobs You May Like</h3>
+                        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px;">
+                            ${similarJobs.map(sJob => `
+                                <div onclick="openJobDetail('${sJob.id}')" style="background: white; padding: 25px; border-radius: 15px; border-left: 6px solid #01411C; cursor: pointer; transition: all 0.3s; box-shadow: 0 3px 15px rgba(0,0,0,0.1);">
+                                    <div style="font-size: 1.3em; color: #01411C; font-weight: bold; margin-bottom: 12px;">${sJob.title}</div>
+                                    <p style="color: #666; margin-top: 10px;">📍 ${sJob.city} | 💰 ${sJob.salary}</p>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                    ` : ''}
+                </div>
+            `;
+            
+            document.getElementById('mainPage').style.display = 'none';
+            document.getElementById('jobDetailPage').style.display = 'block';
+            window.scrollTo(0, 0);
+        }
+
+        function shareJob(platform, jobId) {
+            const job = AppState.jobs.find(j => j.id === jobId);
+            const url = `https://pakjobsmarket.pk/jobs/${jobId}`;
+            const text = `${job.title} at ${job.company} - ${job.salary}`;
+            
+            const shareUrls = {
+                'whatsapp': `https://wa.me/?text=${encodeURIComponent(text + ' ' + url)}`,
+                'facebook': `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`,
+                'twitter': `https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}`,
+                'linkedin': `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`,
+                'email': `mailto:?subject=${encodeURIComponent(job.title)}&body=${encodeURIComponent(text + '\n\n' + url)}`
+            };
+            
+            if (platform === 'copy') {
+                navigator.clipboard.writeText(url);
+                alert('✅ Job link copied to clipboard!');
+            } else {
+                window.open(shareUrls[platform] || url, '_blank');
+            }
+        }
+
+        function goBackToJobs() {
+            document.getElementById('mainPage').style.display = 'block';
+            document.getElementById('jobDetailPage').style.display = 'none';
+            window.scrollTo(0, 0);
+        }
+
+        function updateCityDropdown() {
+            const province = document.getElementById('jobProvince').value;
+            const citySelect = document.getElementById('jobCity');
+            citySelect.innerHTML = '<option value="">Select City</option>';
+            
+            if (province && citiesByProvince[province]) {
+                citiesByProvince[province].forEach(city => {
+                    citySelect.innerHTML += `<option value="${city}">${city}</option>`;
+                });
+            }
+        }
+
+        document.getElementById('searchProvince').addEventListener('change', function() {
+            const citySelect = document.getElementById('searchCity');
+            citySelect.innerHTML = '<option value="">All Cities</option>';
+            
+            if (this.value && citiesByProvince[this.value]) {
+                citiesByProvince[this.value].forEach(city => {
+                    citySelect.innerHTML += `<option value="${city}">${city}</option>`;
+                });
+            }
+        });
+
+        function openAdminPanel() {
+            const password = prompt('🔐 Enter Admin Password:');
+            if (password === 'admin123') {
+                document.getElementById('adminModal').style.display = 'block';
+            } else {
+                alert('❌ Incorrect password!');
+            }
+        }
+
+        function closeAdminPanel() {
+            document.getElementById('adminModal').style.display = 'none';
+        }
+
+        function addJob(event) {
+            event.preventDefault();
+            
+            const newJob = {
+                id: 'job' + Date.now(),
+                title: document.getElementById('jobTitle').value,
+                position: document.getElementById('jobPosition').value,
+                company: document.getElementById('companyName').value,
+                city: document.getElementById('jobCity').value,
+                province: document.getElementById('jobProvince').value,
+                category: document.getElementById('jobCategory').value,
+                salary: document.getElementById('jobSalary').value,
+                deadline: document.getElementById('jobDeadline').value,
+                qualification: document.getElementById('jobQualification').value,
+                image: document.getElementById('jobImage').value || 'https://via.placeholder.com/90?text=Job',
+                description: '<p>' + document.getElementById('jobDescription').value.replace(/\n/g, '</p><p>') + '</p>',
+                shortDesc: document.getElementById('jobDescription').value.substring(0, 150) + '...',
+                applyLink: document.getElementById('jobLink').value,
+                additionalLink: document.getElementById('additionalLink').value
+            };
+            
+            AppState.jobs.unshift(newJob);
+            updateCategoryCounts();
+            renderJobs(AppState.jobs);
+            
+            alert('✅ Job Posted Successfully!');
+            document.getElementById('jobForm').reset();
+            closeAdminPanel();
+        }
+
+        window.onclick = function(event) {
+            if (event.target.id === 'adminModal') closeAdminPanel();
+        }
+
+        function checkAdminStatus() {
+            const urlParams = new URLSearchParams(window.location.search);
+            if (urlParams.get('admin') === 'true') {
+                document.getElementById('adminButton').classList.add('show');
+            }
+        }
+
+        window.addEventListener('load', () => {
+            initializeJobs();
+            checkAdminStatus();
+        });
+    </script>
+</body>
+</html>
